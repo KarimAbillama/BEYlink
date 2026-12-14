@@ -37,6 +37,6 @@ pip install pyproj folium gradio pandas matplotlib requests pillow
 
 ## Credits
 
-Developed by **Karim Abillama** as part of the *AI in Urbanism* programme at [IAAC](https://iaac.net), Barcelona. The earlier course notebooks, co-authored with Maria Magkavali, are in [AI-Urbanism-II-BEYLINK_POCKETHUB](https://github.com/KarimAbillama/AI-Urbanism-II-BEYLINK_POCKETHUB).
+Developed by **Karim Abillama** as part of the *AI in Urbanism* programme at [IAAC](https://iaac.net), Barcelona. The earlier course notebooks, co-authored with Maria Magkavali, are in [beylink-iaac-ai-urbanism](https://github.com/KarimAbillama/beylink-iaac-ai-urbanism).
 
 Now part of the urban research at [KAD Studio](https://www.kadstudio.me).
